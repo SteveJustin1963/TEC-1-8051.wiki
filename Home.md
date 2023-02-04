@@ -1,5 +1,6 @@
   
 ## References
+- https://github.com/SteveJustin1963/tec-AI/wiki#compare-8051-with-attiny85
 - https://www.crossware.com/i8051/Compiler
 - https://www.forth.com/embedded/
 - https://en.wikipedia.org/wiki/C8051
