@@ -1,32 +1,4 @@
-Welcome to the tec-8051 wiki!
-
-## Title
-
-## Abstract
-
-## Introduction 
-
-## Observe and Question 
-
-## Theory - testable
-
-## Prediction
-
-## Method 
-
-## Test
-
-## Report, figures, tables
-
-## Results
-
-## Discuss objectively, scientific significance 
-
-## Conclusion 
-
-## Acknowledgements
-
+  
 ## References
-
-## Iterate, new hypotheses or predictions
+- https://www.crossware.com/i8051/Compiler
 
